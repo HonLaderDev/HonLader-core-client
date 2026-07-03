@@ -1,9 +1,9 @@
 package convertutil
 
 import (
-	game_control_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control"
-	resources_control_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/resources_control"
-	mgl32_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/minecraft/protocol/mgl32"
+	game_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control"
+	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	mgl32_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol/mgl32"
 )
 
 // Empty 创建一个空请求。

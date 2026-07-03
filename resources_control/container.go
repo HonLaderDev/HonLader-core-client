@@ -3,9 +3,9 @@ package resources_control
 import (
 	"context"
 
-	resources_control_api "github.com/EmptyDea-Team/EmptyDea-core-api/frame/resources_control"
-	resources_control_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/resources_control"
-	packet_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/minecraft/protocol/packet"
+	resources_control_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control"
+	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	packet_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol/packet"
 )
 
 // ContainerID 是容器 ID。

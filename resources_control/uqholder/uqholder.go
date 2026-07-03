@@ -1,8 +1,8 @@
 package uqholder
 
 import (
-	uqholder_api "github.com/EmptyDea-Team/EmptyDea-core-api/frame/resources_control/uqholder"
-	resources_control_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/resources_control"
+	uqholder_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control/uqholder"
+	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
 )
 
 // UQHolder 聚合由数据包维护的机器人、玩家、世界和实体状态。

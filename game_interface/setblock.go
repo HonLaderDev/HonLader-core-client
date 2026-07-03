@@ -3,8 +3,8 @@ package game_interface
 import (
 	"context"
 
-	game_interface_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/game_interface"
-	protocol_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/minecraft/protocol"
+	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
+	protocol_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol"
 )
 
 // SetBlock 是远程 setblock 实现。

@@ -4,8 +4,8 @@ import (
 	"context"
 	"slices"
 
-	resources_control_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/resources_control"
-	protocol_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/minecraft/protocol"
+	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	protocol_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol"
 )
 
 // ConstantPacket 记载远程登录序列常量。

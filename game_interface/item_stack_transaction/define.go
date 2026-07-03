@@ -1,8 +1,8 @@
 package item_stack_transaction
 
 import (
-	game_interface_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/game_interface"
-	"github.com/EmptyDea-Team/EmptyDea-core-client/game_interface/item_stack_operation"
+	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
+	"github.com/RedLaderDev/RedLader-core-client/game_interface/item_stack_operation"
 )
 
 // ItemStackTransaction 是远程单个物品操作事务，

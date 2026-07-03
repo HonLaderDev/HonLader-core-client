@@ -26,7 +26,7 @@ func pipeAddress(address string) (string, error) {
 	if strings.HasPrefix(address, `\\.\pipe\`) {
 		return address, nil
 	}
-	return `\\.\pipe\emptydea-core-` + sanitizePipeName(address), nil
+	return `\\.\pipe\redlader-core-` + sanitizePipeName(address), nil
 }
 
 func sanitizePipeName(address string) string {

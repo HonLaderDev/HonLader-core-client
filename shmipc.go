@@ -28,7 +28,7 @@ func (ShmIPC) DialContext(ctx context.Context, address string) (net.Conn, error)
 	conf := shmipc.DefaultSessionManagerConfig()
 	conf.Network = "unix"
 	conf.Address = path
-	conf.ShareMemoryPathPrefix = filepath.Join(os.TempDir(), "emptydea-core", "shmipc-"+shmIPCFileName(address))
+	conf.ShareMemoryPathPrefix = filepath.Join(os.TempDir(), "redlader-core", "shmipc-"+shmIPCFileName(address))
 	conf.QueuePath = conf.ShareMemoryPathPrefix + "_queue"
 	if deadline, ok := ctx.Deadline(); ok {
 		conf.ConnectionWriteTimeout = time.Until(deadline)
@@ -52,7 +52,7 @@ func shmIPCAddress(address string) (string, error) {
 	if filepath.IsAbs(address) {
 		return address, nil
 	}
-	return filepath.Join(os.TempDir(), "emptydea-core", shmIPCFileName(address)), nil
+	return filepath.Join(os.TempDir(), "redlader-core", shmIPCFileName(address)), nil
 }
 
 func shmIPCFileName(address string) string {

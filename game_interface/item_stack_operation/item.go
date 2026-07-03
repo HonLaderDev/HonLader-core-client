@@ -1,6 +1,6 @@
 package item_stack_operation
 
-import item_stack_operation_api "github.com/EmptyDea-Team/EmptyDea-core-api/frame/game_interface/item_stack_operation"
+import item_stack_operation_api "github.com/RedLaderDev/RedLader-core-api/frame/game_interface/item_stack_operation"
 
 type (
 	// ExpectedNewItem 描述物品堆栈操作完成后的期望物品信息。

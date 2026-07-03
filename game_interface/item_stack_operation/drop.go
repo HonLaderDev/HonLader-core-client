@@ -1,6 +1,6 @@
 package item_stack_operation
 
-import "github.com/EmptyDea-Team/EmptyDea-core-client/resources_control"
+import "github.com/RedLaderDev/RedLader-core-client/resources_control"
 
 // Drop 指示物品丢弃操作。
 type Drop struct {

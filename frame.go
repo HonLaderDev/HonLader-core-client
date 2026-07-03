@@ -3,8 +3,8 @@ package client
 import (
 	"context"
 
-	frame_api "github.com/EmptyDea-Team/EmptyDea-core-api/frame"
-	api_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb"
+	frame_api "github.com/RedLaderDev/RedLader-core-api/frame"
+	api_pb "github.com/RedLaderDev/RedLader-core-api/pb"
 	"google.golang.org/grpc"
 	"google.golang.org/protobuf/types/known/emptypb"
 )

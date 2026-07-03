@@ -3,10 +3,10 @@ package item_stack_transaction
 import (
 	"fmt"
 
-	game_interface_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/game_interface"
-	resources_control_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/resources_control"
-	"github.com/EmptyDea-Team/EmptyDea-core-client/game_interface/item_stack_operation"
-	"github.com/EmptyDea-Team/EmptyDea-core-client/resources_control"
+	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
+	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	"github.com/RedLaderDev/RedLader-core-client/game_interface/item_stack_operation"
+	"github.com/RedLaderDev/RedLader-core-client/resources_control"
 	"google.golang.org/protobuf/types/known/structpb"
 )
 

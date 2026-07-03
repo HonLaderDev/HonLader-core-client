@@ -3,10 +3,10 @@ package uqholder
 import (
 	"context"
 
-	client_convertutil "github.com/EmptyDea-Team/EmptyDea-core-client/convertutil"
+	client_convertutil "github.com/RedLaderDev/RedLader-core-client/convertutil"
 
-	resources_control_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/resources_control"
-	mgl32_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/minecraft/protocol/mgl32"
+	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	mgl32_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol/mgl32"
 )
 
 // Bot 暴露机器人自身状态的只读查询接口。

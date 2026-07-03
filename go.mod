@@ -1,9 +1,9 @@
-module github.com/EmptyDea-Team/EmptyDea-core-client
+module github.com/RedLaderDev/RedLader-core-client
 
 go 1.26
 
 require (
-	github.com/EmptyDea-Team/EmptyDea-core-api v0.0.1
+	github.com/RedLaderDev/RedLader-core-api v0.0.1
 	github.com/cloudwego/shmipc-go v0.2.0
 	github.com/google/uuid v1.6.0
 	google.golang.org/grpc v1.81.1
@@ -26,4 +26,4 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260226221140-a57be14db171 // indirect
 )
 
-replace github.com/EmptyDea-Team/EmptyDea-core-api => ../EmptyDea-core-api
+replace github.com/RedLaderDev/RedLader-core-api => ../RedLader-core-api

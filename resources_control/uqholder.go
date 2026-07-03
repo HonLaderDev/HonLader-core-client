@@ -1,6 +1,6 @@
 package resources_control
 
-import uqholder_client "github.com/EmptyDea-Team/EmptyDea-core-client/resources_control/uqholder"
+import uqholder_client "github.com/RedLaderDev/RedLader-core-client/resources_control/uqholder"
 
 type (
 	// UQHolder 聚合由数据包维护的机器人、玩家、世界和实体状态。

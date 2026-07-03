@@ -5,7 +5,7 @@ import (
 	"net"
 )
 
-// Network 表示 EmptyDeaCore gRPC 客户端支持的网络层实现。
+// Network 表示 RedLaderCore gRPC 客户端支持的网络层实现。
 type Network interface {
 	// DialContext 尝试连接到指定地址。
 	DialContext(ctx context.Context, address string) (net.Conn, error)

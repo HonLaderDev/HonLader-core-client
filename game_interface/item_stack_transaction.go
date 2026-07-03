@@ -1,9 +1,9 @@
 package game_interface
 
 import (
-	item_stack_transaction_api "github.com/EmptyDea-Team/EmptyDea-core-api/frame/game_interface/item_stack_transaction"
-	game_interface_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/game_interface"
-	item_stack_transaction_client "github.com/EmptyDea-Team/EmptyDea-core-client/game_interface/item_stack_transaction"
+	item_stack_transaction_api "github.com/RedLaderDev/RedLader-core-api/frame/game_interface/item_stack_transaction"
+	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
+	item_stack_transaction_client "github.com/RedLaderDev/RedLader-core-client/game_interface/item_stack_transaction"
 )
 
 // ItemStackOperation 是物品操作请求的包装实现。

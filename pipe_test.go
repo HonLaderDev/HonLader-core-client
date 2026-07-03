@@ -8,7 +8,7 @@ import (
 	"runtime"
 	"testing"
 
-	api_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb"
+	api_pb "github.com/RedLaderDev/RedLader-core-api/pb"
 	"google.golang.org/grpc"
 	"google.golang.org/protobuf/types/known/emptypb"
 )
@@ -19,7 +19,7 @@ func TestPipeAddress(t *testing.T) {
 		t.Fatalf("PipeAddress() error = %v", err)
 	}
 	if runtime.GOOS == "windows" {
-		if address != `\\.\pipe\emptydea-core-test-listener` {
+		if address != `\\.\pipe\redlader-core-test-listener` {
 			t.Fatalf("PipeAddress() = %q", address)
 		}
 		return

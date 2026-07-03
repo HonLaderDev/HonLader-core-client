@@ -4,12 +4,12 @@ import (
 	"context"
 	"time"
 
-	uqholder_api "github.com/EmptyDea-Team/EmptyDea-core-api/frame/resources_control/uqholder"
-	client_convertutil "github.com/EmptyDea-Team/EmptyDea-core-client/convertutil"
+	uqholder_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control/uqholder"
+	client_convertutil "github.com/RedLaderDev/RedLader-core-client/convertutil"
 
-	resources_control_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/resources_control"
-	protocol_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/minecraft/protocol"
-	mgl32_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/minecraft/protocol/mgl32"
+	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	protocol_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol"
+	mgl32_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol/mgl32"
 )
 
 // Player 暴露单个玩家状态的只读视图。

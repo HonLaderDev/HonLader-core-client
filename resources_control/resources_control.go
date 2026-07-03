@@ -3,11 +3,11 @@ package resources_control
 import (
 	"context"
 
-	resources_control_api "github.com/EmptyDea-Team/EmptyDea-core-api/frame/resources_control"
-	uqholder_api "github.com/EmptyDea-Team/EmptyDea-core-api/frame/resources_control/uqholder"
-	resources_control_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/game_control/resources_control"
-	packet_pb "github.com/EmptyDea-Team/EmptyDea-core-api/pb/minecraft/protocol/packet"
-	uqholder_client "github.com/EmptyDea-Team/EmptyDea-core-client/resources_control/uqholder"
+	resources_control_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control"
+	uqholder_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control/uqholder"
+	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	packet_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol/packet"
+	uqholder_client "github.com/RedLaderDev/RedLader-core-client/resources_control/uqholder"
 	"google.golang.org/grpc"
 )
 

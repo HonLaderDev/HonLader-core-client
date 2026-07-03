@@ -1,6 +1,6 @@
 package item_stack_operation
 
-import "github.com/EmptyDea-Team/EmptyDea-core-client/resources_control"
+import "github.com/RedLaderDev/RedLader-core-client/resources_control"
 
 // Move 指示物品移动操作。
 type Move struct {

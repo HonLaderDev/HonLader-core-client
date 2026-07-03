@@ -1,9 +1,9 @@
 package item_stack_transaction
 
 import (
-	item_stack_transaction_api "github.com/EmptyDea-Team/EmptyDea-core-api/frame/game_interface/item_stack_transaction"
-	"github.com/EmptyDea-Team/EmptyDea-core-client/game_interface/item_stack_operation"
-	"github.com/EmptyDea-Team/EmptyDea-core-client/resources_control"
+	item_stack_transaction_api "github.com/RedLaderDev/RedLader-core-api/frame/game_interface/item_stack_transaction"
+	"github.com/RedLaderDev/RedLader-core-client/game_interface/item_stack_operation"
+	"github.com/RedLaderDev/RedLader-core-client/resources_control"
 )
 
 // MoveItem 将 source 处的物品移动到 destination 处，

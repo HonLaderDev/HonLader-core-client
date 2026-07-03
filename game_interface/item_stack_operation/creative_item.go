@@ -1,6 +1,6 @@
 package item_stack_operation
 
-import "github.com/EmptyDea-Team/EmptyDea-core-client/resources_control"
+import "github.com/RedLaderDev/RedLader-core-client/resources_control"
 
 // CreativeItem 指示创造物品获取操作。
 type CreativeItem struct {
