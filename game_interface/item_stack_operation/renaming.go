@@ -1,6 +1,6 @@
 package item_stack_operation
 
-import "github.com/RedLaderDev/RedLader-core-client/resources_control"
+import "github.com/HonLaderDev/HonLader-core-client/resources_control"
 
 // Renaming 指示基于铁砧的物品重命名操作。
 type Renaming struct {

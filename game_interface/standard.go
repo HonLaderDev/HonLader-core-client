@@ -1,9 +1,9 @@
 package game_interface
 
 import (
-	game_interface_api "github.com/RedLaderDev/RedLader-core-api/frame/game_interface"
-	item_stack_transaction_api "github.com/RedLaderDev/RedLader-core-api/frame/game_interface/item_stack_transaction"
-	item_stack_transaction_client "github.com/RedLaderDev/RedLader-core-client/game_interface/item_stack_transaction"
+	game_interface_api "github.com/HonLaderDev/HonLader-core-api/frame/game_interface"
+	item_stack_transaction_api "github.com/HonLaderDev/HonLader-core-api/frame/game_interface/item_stack_transaction"
+	item_stack_transaction_client "github.com/HonLaderDev/HonLader-core-client/game_interface/item_stack_transaction"
 )
 
 var (

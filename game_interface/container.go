@@ -3,7 +3,7 @@ package game_interface
 import (
 	"context"
 
-	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
+	game_interface_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/game_interface"
 )
 
 // ContainerOpenAndClose 是远程容器打开和关闭控制系统。

@@ -1,8 +1,8 @@
 package resources_control
 
 import (
-	resources_control_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control"
-	uqholder_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control/uqholder"
+	resources_control_api "github.com/HonLaderDev/HonLader-core-api/frame/resources_control"
+	uqholder_api "github.com/HonLaderDev/HonLader-core-api/frame/resources_control/uqholder"
 )
 
 var (

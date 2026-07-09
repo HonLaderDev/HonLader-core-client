@@ -3,11 +3,11 @@ package resources_control
 import (
 	"context"
 
-	resources_control_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control"
-	uqholder_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control/uqholder"
-	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
-	packet_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol/packet"
-	uqholder_client "github.com/RedLaderDev/RedLader-core-client/resources_control/uqholder"
+	resources_control_api "github.com/HonLaderDev/HonLader-core-api/frame/resources_control"
+	uqholder_api "github.com/HonLaderDev/HonLader-core-api/frame/resources_control/uqholder"
+	resources_control_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/resources_control"
+	packet_pb "github.com/HonLaderDev/HonLader-core-api/pb/minecraft/protocol/packet"
+	uqholder_client "github.com/HonLaderDev/HonLader-core-client/resources_control/uqholder"
 	"google.golang.org/grpc"
 )
 

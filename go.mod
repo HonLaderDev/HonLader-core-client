@@ -1,9 +1,9 @@
-module github.com/RedLaderDev/RedLader-core-client
+module github.com/HonLaderDev/HonLader-core-client
 
 go 1.26
 
 require (
-	github.com/RedLaderDev/RedLader-core-api v0.0.1
+	github.com/HonLaderDev/HonLader-core-api v0.0.1
 	github.com/cloudwego/shmipc-go v0.2.0
 	github.com/google/uuid v1.6.0
 	google.golang.org/grpc v1.81.1
@@ -26,4 +26,4 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260226221140-a57be14db171 // indirect
 )
 
-replace github.com/RedLaderDev/RedLader-core-api => ../RedLader-core-api
+replace github.com/HonLaderDev/HonLader-core-api => ../HonLader-core-api

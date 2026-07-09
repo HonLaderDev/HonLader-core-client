@@ -1,15 +1,15 @@
 package client
 
 import (
-	frame_api "github.com/RedLaderDev/RedLader-core-api/frame"
-	game_interface_api "github.com/RedLaderDev/RedLader-core-api/frame/game_interface"
-	resources_control_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control"
-	gi_client "github.com/RedLaderDev/RedLader-core-client/game_interface"
-	rc_client "github.com/RedLaderDev/RedLader-core-client/resources_control"
+	frame_api "github.com/HonLaderDev/HonLader-core-api/frame"
+	game_interface_api "github.com/HonLaderDev/HonLader-core-api/frame/game_interface"
+	resources_control_api "github.com/HonLaderDev/HonLader-core-api/frame/resources_control"
+	gi_client "github.com/HonLaderDev/HonLader-core-client/game_interface"
+	rc_client "github.com/HonLaderDev/HonLader-core-client/resources_control"
 	"google.golang.org/grpc"
 )
 
-// Client 是 RedLaderCore gRPC API 客户端入口。
+// Client 是 HonLaderCore gRPC API 客户端入口。
 type Client struct {
 	conn     grpc.ClientConnInterface
 	grpcConn *grpc.ClientConn

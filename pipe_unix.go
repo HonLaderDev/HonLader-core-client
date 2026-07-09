@@ -27,7 +27,7 @@ func pipeAddress(address string) (string, error) {
 	if filepath.IsAbs(address) {
 		return address, nil
 	}
-	return filepath.Join(os.TempDir(), "redlader-core", pipeFileName(address)), nil
+	return filepath.Join(os.TempDir(), "honlader-core", pipeFileName(address)), nil
 }
 
 func pipeFileName(address string) string {

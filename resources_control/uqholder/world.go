@@ -3,10 +3,10 @@ package uqholder
 import (
 	"context"
 
-	uqholder_api "github.com/RedLaderDev/RedLader-core-api/frame/resources_control/uqholder"
-	client_convertutil "github.com/RedLaderDev/RedLader-core-client/convertutil"
+	uqholder_api "github.com/HonLaderDev/HonLader-core-api/frame/resources_control/uqholder"
+	client_convertutil "github.com/HonLaderDev/HonLader-core-client/convertutil"
 
-	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	resources_control_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/resources_control"
 )
 
 // World 暴露世界状态的只读查询接口。

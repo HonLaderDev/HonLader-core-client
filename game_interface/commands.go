@@ -3,9 +3,9 @@ package game_interface
 import (
 	"context"
 
-	game_interface_api "github.com/RedLaderDev/RedLader-core-api/frame/game_interface"
-	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
-	packet_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol/packet"
+	game_interface_api "github.com/HonLaderDev/HonLader-core-api/frame/game_interface"
+	game_interface_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/game_interface"
+	packet_pb "github.com/HonLaderDev/HonLader-core-api/pb/minecraft/protocol/packet"
 )
 
 // Commands 是远程命令收发实现。

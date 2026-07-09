@@ -4,12 +4,12 @@ import (
 	"context"
 	"fmt"
 
-	game_interface_api "github.com/RedLaderDev/RedLader-core-api/frame/game_interface"
-	resources_uqholder "github.com/RedLaderDev/RedLader-core-client/resources_control/uqholder"
+	game_interface_api "github.com/HonLaderDev/HonLader-core-api/frame/game_interface"
+	resources_uqholder "github.com/HonLaderDev/HonLader-core-client/resources_control/uqholder"
 
-	game_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control"
-	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
-	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	game_control_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control"
+	game_interface_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/game_interface"
+	resources_control_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/resources_control"
 	"google.golang.org/grpc"
 )
 

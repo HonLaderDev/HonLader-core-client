@@ -1,6 +1,6 @@
 package item_stack_operation
 
-import "github.com/RedLaderDev/RedLader-core-client/resources_control"
+import "github.com/HonLaderDev/HonLader-core-client/resources_control"
 
 // Crafting 指示合成操作。
 type Crafting struct {

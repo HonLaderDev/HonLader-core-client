@@ -4,8 +4,8 @@ import (
 	"context"
 	"slices"
 
-	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
-	packet_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol/packet"
+	resources_control_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/resources_control"
+	packet_pb "github.com/HonLaderDev/HonLader-core-api/pb/minecraft/protocol/packet"
 	"google.golang.org/protobuf/types/known/emptypb"
 )
 

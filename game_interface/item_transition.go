@@ -3,10 +3,10 @@ package game_interface
 import (
 	"context"
 
-	resources_control_client "github.com/RedLaderDev/RedLader-core-client/resources_control"
+	resources_control_client "github.com/HonLaderDev/HonLader-core-client/resources_control"
 
-	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
-	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	game_interface_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/game_interface"
+	resources_control_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/resources_control"
 )
 
 // ItemTransition 是远程物品状态转移实现。

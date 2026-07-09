@@ -1,8 +1,8 @@
-# RedLader-core-client
+# HonLader-core-client
 
-`RedLader-core-client` 是 RedLaderCore 的 gRPC 客户端封装模块。它依赖 `RedLader-core-api` 的 `pb` 类型，对外提供更接近 core 源码风格的调用入口。
+`HonLader-core-client` 是 HonLaderCore 的 gRPC 客户端封装模块。它依赖 `HonLader-core-api` 的 `pb` 类型，对外提供更接近 core 源码风格的调用入口。
 
-这个模块不依赖 `RedLader-core` 源码，也不直接导入 mousetunnel。客户端侧只处理 gRPC 请求、响应和必要的本地轻量类型。
+这个模块不依赖 `HonLader-core` 源码，也不直接导入 mousetunnel。客户端侧只处理 gRPC 请求、响应和必要的本地轻量类型。
 
 ## 目录结构
 
@@ -29,7 +29,7 @@ import (
 	"context"
 	"log"
 
-	client "github.com/RedLaderDev/RedLader-core-client"
+	client "github.com/HonLaderDev/HonLader-core-client"
 )
 
 func main() {
@@ -51,7 +51,7 @@ func main() {
 
 ## 启动连接
 
-`FrameConfig` 来自 `RedLader-core-api/frame`，在客户端中以类型别名导出：
+`FrameConfig` 来自 `HonLader-core-api/frame`，在客户端中以类型别名导出：
 
 ```go
 _, err := c.Frame().StartConnection(ctx, client.FrameConfig{
@@ -78,11 +78,11 @@ _ = gameInterface
 
 ## 本地开发
 
-当前模块直接依赖 `github.com/RedLaderDev/RedLader-core-api`。本地联调时如需改用 sibling 模块，可临时在本机添加 replace。
+当前模块直接依赖 `github.com/HonLaderDev/HonLader-core-api`。本地联调时如需改用 sibling 模块，可临时在本机添加 replace。
 
 验证：
 
 ```bash
-cd RedLader-core-client
+cd HonLader-core-client
 go test ./...
 ```

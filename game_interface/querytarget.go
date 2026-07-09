@@ -3,7 +3,7 @@ package game_interface
 import (
 	"context"
 
-	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
+	game_interface_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/game_interface"
 )
 
 // Querytarget 是远程 querytarget 实现。

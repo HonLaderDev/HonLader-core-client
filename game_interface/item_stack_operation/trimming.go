@@ -1,6 +1,6 @@
 package item_stack_operation
 
-import "github.com/RedLaderDev/RedLader-core-client/resources_control"
+import "github.com/HonLaderDev/HonLader-core-client/resources_control"
 
 // Trimming 指示锻造台纹饰操作。
 type Trimming struct {

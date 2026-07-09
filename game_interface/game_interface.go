@@ -1,9 +1,9 @@
 package game_interface
 
 import (
-	game_interface_api "github.com/RedLaderDev/RedLader-core-api/frame/game_interface"
-	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
-	resources_control_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/resources_control"
+	game_interface_api "github.com/HonLaderDev/HonLader-core-api/frame/game_interface"
+	game_interface_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/game_interface"
+	resources_control_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/resources_control"
 	"google.golang.org/grpc"
 )
 

@@ -3,11 +3,11 @@ package game_interface
 import (
 	"context"
 
-	resources_control_client "github.com/RedLaderDev/RedLader-core-client/resources_control"
+	resources_control_client "github.com/HonLaderDev/HonLader-core-client/resources_control"
 
-	game_interface_pb "github.com/RedLaderDev/RedLader-core-api/pb/game_control/game_interface"
-	protocol_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol"
-	mgl32_pb "github.com/RedLaderDev/RedLader-core-api/pb/minecraft/protocol/mgl32"
+	game_interface_pb "github.com/HonLaderDev/HonLader-core-api/pb/game_control/game_interface"
+	protocol_pb "github.com/HonLaderDev/HonLader-core-api/pb/minecraft/protocol"
+	mgl32_pb "github.com/HonLaderDev/HonLader-core-api/pb/minecraft/protocol/mgl32"
 )
 
 // UseItemOnBlocks 是机器人在使用手持物品对方块进行操作时的通用结构体。
