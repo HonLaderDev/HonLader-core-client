@@ -144,3 +144,21 @@ func (c *ConstantPacket) TrimRecipeNetworkID(ctx context.Context) (networkID uin
 	}
 	return resp.NetworkID, nil
 }
+
+// ShieldDecorationRecipeNetworkID 返回盾牌旗帜装饰操作对应合成配方的网络 ID。
+func (c *ConstantPacket) ShieldDecorationRecipeNetworkID(ctx context.Context) (networkID uint32, err error) {
+	resp, err := c.client.GetShieldDecorationRecipeNetworkID(ctx, &resources_control_pb.GetShieldDecorationRecipeNetworkIDRequest{})
+	if err != nil {
+		return 0, err
+	}
+	return resp.NetworkID, nil
+}
+
+// DecoratedPotRecipeNetworkID 返回纹饰陶罐操作对应合成配方的网络 ID。
+func (c *ConstantPacket) DecoratedPotRecipeNetworkID(ctx context.Context) (networkID uint32, err error) {
+	resp, err := c.client.GetDecoratedPotRecipeNetworkID(ctx, &resources_control_pb.GetDecoratedPotRecipeNetworkIDRequest{})
+	if err != nil {
+		return 0, err
+	}
+	return resp.NetworkID, nil
+}

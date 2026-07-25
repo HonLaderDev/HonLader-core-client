@@ -3,6 +3,7 @@ package client
 import (
 	frame_api "github.com/HonLaderDev/HonLader-core-api/frame"
 	game_interface_api "github.com/HonLaderDev/HonLader-core-api/frame/game_interface"
+	nbt_assigner_api "github.com/HonLaderDev/HonLader-core-api/frame/nbt_assigner"
 	resources_control_api "github.com/HonLaderDev/HonLader-core-api/frame/resources_control"
 	gi_client "github.com/HonLaderDev/HonLader-core-client/game_interface"
 	rc_client "github.com/HonLaderDev/HonLader-core-client/resources_control"
@@ -43,6 +44,11 @@ func (c *Client) Resources() resources_control_api.Resources {
 // GameInterface 返回游戏交互层客户端集合。
 func (c *Client) GameInterface() game_interface_api.GameInterface {
 	return gi_client.New(c.conn)
+}
+
+// NBTAssigner 返回 NBT 方块放置客户端。
+func (c *Client) NBTAssigner() nbt_assigner_api.NBTAssigner {
+	return newNBTAssigner(c.conn)
 }
 
 // Close 关闭底层 gRPC 连接。
